@@ -1,0 +1,12 @@
+# .htaccess в корне
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+</IfModule>
+
+# Защитить inc
+<IfModule mod_authz_core.c>
+  <Directory "inc">
+    Require all denied
+  </Directory>
+</IfModule>
+
